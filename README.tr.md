@@ -30,7 +30,7 @@ src/                 # Next.js arayüzü
 
 ## Akıllı Kontrat (Move)
 
-Detaylı dokümantasyon için `move/counter/README.tr.md` (ve İngilizce için `README.md`) dosyalarına bakın. Başlıca özellikler:
+Detaylı [dokümantasyon] için (./move/counter/README.tr.md) (ve İngilizce için `README.md`) dosyalarına bakın. Başlıca özellikler:
 
 - Paylaşılan `Counter { id, owner, count }`
 - Giriş fonksiyonları: `create`, `increment`, `decrement`, `reset` (sahip), `set_value` (sahip)
