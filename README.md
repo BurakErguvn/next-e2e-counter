@@ -30,7 +30,7 @@ src/                 # Next.js web UI
 
 ## Smart Contract (Move)
 
-See detailed [docs] inside (./move/counter/README.md) (and `README.tr.md`). Key features:
+See detailed [docs](./move/counter/README.md) inside `move/counter/README.md` (and `README.tr.md`). Key features:
 
 - Shared `Counter { id, owner, count }`
 - Public entry functions: `create`, `increment`, `decrement`, `reset` (owner), `set_value` (owner)
